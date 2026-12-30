@@ -1,0 +1,16 @@
+# Variáveis de ambiente e segredos
+.env
+
+# Dependências
+node_modules/
+__pycache__/
+venv/
+.venv/
+
+# Arquivos enviados pelos usuários
+uploads/
+
+# Arquivos do sistema e do editor
+.DS_Store
+.vscode/
+*.log
